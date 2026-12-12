@@ -25,7 +25,7 @@ No packages, build step, database, account, or internet connection are required 
 - Student A retains the illustrative 2026–27 record and 19 / 22 Term 1 attendance summary.
 - Unavailable assessment values remain unentered. No skill-grade scale, dates, observations, or progress values are fabricated.
 
-## Files
+## Files.
 
 - `index.html` — app shell
 - `styles.css` — responsive layout and styling
